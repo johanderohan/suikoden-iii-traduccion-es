@@ -15,16 +15,20 @@ versión USA para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.0.4 — Aviso de equipo y lotería](../../releases/tag/v1.0.4)**.
+Última versión: **[v1.0.5 — Carrera de caballos](../../releases/tag/v1.0.5)**.
 
-v1.0.4 corrige dos errores avisados por un jugador y traduce textos que se habían quedado sin extraer:
+v1.0.5 traduce la carrera de caballos del castillo: menú, marcadores, modos, ayuda con los controles y
+avisos. Los rótulos de la carrera van en mayúsculas sin tildes porque esa fuente solo tiene A-Z. Los
+créditos finales siguen en inglés a propósito: usan una fuente propia sin ñ ni tildes.
+
+v1.0.4 corrigió dos errores avisados por un jugador y tradujo textos que se habían quedado sin extraer:
 
 - el aviso «No se puede equipar» salía pegado a «Historia de %s Capítulo %d» en el menú de Equipo
   (y lo mismo podía pasar con «Este personaje no puede equipar este objeto» y tres avisos de la
   tarjeta de memoria);
 - la lotería estaba en inglés («Lo tiro» / «Me quedo los boletos sin premio», «Te ha tocado el…»);
-- también se han traducido el ascensor del castillo (frases y plantas), la galería y la elección del
-  sucesor del Campeón de la Llama. Siguen en inglés la carrera de caballos y los créditos finales.
+- también se tradujeron el ascensor del castillo (frases y plantas), la galería y la elección del
+  sucesor del Campeón de la Llama.
 
 v1.0.3 corrigió tres errores avisados por un jugador y los parecidos que aparecieron al revisar:
 
@@ -68,7 +72,7 @@ punteros, las tablas de sectores, las imágenes y la fuente. El parche se ha apl
 original y el resultado coincide byte a byte con la imagen probada.
 
 **No se ha jugado el juego entero**: no se han visto en pantalla las guerras, los duelos, las tiendas
-de compraventa, el castillo, la lotería, el periódico ni los finales. Esos textos están traducidos y medidos
+de compraventa, el castillo, la lotería, la carrera de caballos, el periódico ni los finales. Esos textos están traducidos y medidos
 con las fuentes del juego, pero sin comprobar en partida. **No se ha probado en una PS2 real.**
 La traducción y su revisión se han hecho con asistencia de IA, sin revisores humanos independientes.
 
@@ -96,9 +100,9 @@ Si encuentras un texto cortado, en inglés o un error, abre una incidencia con u
    Si no coincide, el parche fallará o dará un resultado corrupto.
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
-   - **Linux / macOS**: `xdelta3 -d -s "Suikoden III (USA).iso" suikoden-iii-traduccion-es-v1.0.4.xdelta "Suikoden III (ES).iso"`
-5. Para **v1.0.4**, comprueba que el ISO resultante tiene MD5 **`ae78e00e8476902683370d0515034546`**
-   (mismo tamaño que el original). Con v1.0.3 era `8b74ab3a16bbf54dd8da7db5cdcb5b2c`.
+   - **Linux / macOS**: `xdelta3 -d -s "Suikoden III (USA).iso" suikoden-iii-traduccion-es-v1.0.5.xdelta "Suikoden III (ES).iso"`
+5. Para **v1.0.5**, comprueba que el ISO resultante tiene MD5 **`4dba6a51c85d01909b89d0aec5581a60`**
+   (mismo tamaño que el original). Con v1.0.4 era `ae78e00e8476902683370d0515034546`.
 6. Carga el ISO resultante en tu emulador (PCSX2) o en tu método habitual para PS2.
 
 Aplica cada versión sobre el **ISO USA original**, no sobre uno ya traducido.
