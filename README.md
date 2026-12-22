@@ -15,7 +15,9 @@ versión USA para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.0.5 — Carrera de caballos](../../releases/tag/v1.0.5)**.
+Última versión: **[v1.0.6 — Diálogos y ficha de Ultra Gadget Z](../../releases/tag/v1.0.6)**.
+
+Se ha corregido un diálogo sobre el castillo de Brass que se cortaba antes de terminar. También se ha acortado el anuncio del ganador y se han traducido la ficha de Ultra Gadget Z, seis intervenciones breves y las descripciones de fuego, viento y rayo en las batallas de ejército.
 
 v1.0.5 traduce la carrera de caballos del castillo: menú, marcadores, modos, ayuda con los controles y
 avisos. Los rótulos de la carrera van en mayúsculas sin tildes porque esa fuente solo tiene A-Z. Los
@@ -100,8 +102,8 @@ Si encuentras un texto cortado, en inglés o un error, abre una incidencia con u
    Si no coincide, el parche fallará o dará un resultado corrupto.
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
-   - **Linux / macOS**: `xdelta3 -d -s "Suikoden III (USA).iso" suikoden-iii-traduccion-es-v1.0.5.xdelta "Suikoden III (ES).iso"`
-5. Para **v1.0.5**, comprueba que el ISO resultante tiene MD5 **`4dba6a51c85d01909b89d0aec5581a60`**
+   - **Linux / macOS**: `xdelta3 -d -s "Suikoden III (USA).iso" suikoden-iii-traduccion-es-v1.0.6.xdelta "Suikoden III (ES).iso"`
+5. Para **v1.0.6**, comprueba que el ISO resultante tiene MD5 **`044938e218ae0304e3db7d226b9f7eac`**
    (mismo tamaño que el original). Con v1.0.4 era `ae78e00e8476902683370d0515034546`.
 6. Carga el ISO resultante en tu emulador (PCSX2) o en tu método habitual para PS2.
 
