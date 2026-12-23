@@ -15,9 +15,11 @@ versión USA para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.0.7 — Historial de precios](../../releases/tag/v1.0.7)**.
+Última versión: **[v1.0.8 — Descripciones de combate](../../releases/tag/v1.0.8)**.
 
-En el menú de comercio, «Historial de precios» pasa a «Historial» para evitar que el texto se salga del recuadro. Se han comprobado las dos copias del rótulo en la ISO. Falta confirmar su aspecto en la aldea de los patos en el capítulo 2.
+Se han acortado 23 descripciones de ataques combinados, magia y runas para que quepan en la barra inferior de combate. Entre ellas está la de Tinto, que perdía letras al principio y al final. Los efectos de los ataques se mantienen.
+
+En la 1.0.7, en el menú de comercio, «Historial de precios» pasa a «Historial» para evitar que el texto se salga del recuadro. Se han comprobado las dos copias del rótulo en la ISO. Falta confirmar su aspecto en la aldea de los patos en el capítulo 2.
 
 En la 1.0.6 se ha corregido un diálogo sobre el castillo de Brass que se cortaba antes de terminar. También se ha acortado el anuncio del ganador y se han traducido la ficha de Ultra Gadget Z, seis intervenciones breves y las descripciones de fuego, viento y rayo en las batallas de ejército.
 
@@ -104,8 +106,8 @@ Si encuentras un texto cortado, en inglés o un error, abre una incidencia con u
    Si no coincide, el parche fallará o dará un resultado corrupto.
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
-   - **Linux / macOS**: `xdelta3 -d -s "Suikoden III (USA).iso" suikoden-iii-traduccion-es-v1.0.7.xdelta "Suikoden III (ES).iso"`
-5. Para **v1.0.7**, comprueba que el ISO resultante tiene MD5 **`9d9eebc3760b5c22b3bee30daa65a640`**
+   - **Linux / macOS**: `xdelta3 -d -s "Suikoden III (USA).iso" suikoden-iii-traduccion-es-v1.0.8.xdelta "Suikoden III (ES).iso"`
+5. Para **v1.0.8**, comprueba que el ISO resultante tiene MD5 **`b09f43674855ac58377ae39256e1977d`**
    (mismo tamaño que el original). Con v1.0.4 era `ae78e00e8476902683370d0515034546`.
 6. Carga el ISO resultante en tu emulador (PCSX2) o en tu método habitual para PS2.
 
