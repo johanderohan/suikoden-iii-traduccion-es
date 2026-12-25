@@ -15,9 +15,15 @@ versión USA para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.0.8 — Descripciones de combate](../../releases/tag/v1.0.8)**.
+Última versión: **[v1.0.9 — Batallas de ejército, entrenamiento y diálogos](../../releases/tag/v1.0.9)**.
 
-Se han acortado 23 descripciones de ataques combinados, magia y runas para que quepan en la barra inferior de combate. Entre ellas está la de Tinto, que perdía letras al principio y al final. Los efectos de los ataques se mantienen.
+- Se acortan el diálogo del caballero de Zexen sobre las órdenes del castillo de Brass, una frase del duelo con Edge y el aviso de Kidd cuando falta dinero.
+- Se ajustan los avisos de entrenamiento físico y mágico y las cifras de daño y curación de la base en las batallas de ejército.
+- Se traducen los cuatro rótulos de fase que seguían en inglés en dos paquetes de batalla.
+
+Se han verificado los textos y gráficos en la ISO. Falta comprobar las escenas concretas del aviso en partida y probar en PS2 real.
+
+En la 1.0.8 se han acortado 23 descripciones de ataques combinados, magia y runas para que quepan en la barra inferior de combate. Entre ellas está la de Tinto, que perdía letras al principio y al final. Los efectos de los ataques se mantienen.
 
 En la 1.0.7, en el menú de comercio, «Historial de precios» pasa a «Historial» para evitar que el texto se salga del recuadro. Se han comprobado las dos copias del rótulo en la ISO. Falta confirmar su aspecto en la aldea de los patos en el capítulo 2.
 
@@ -106,8 +112,8 @@ Si encuentras un texto cortado, en inglés o un error, abre una incidencia con u
    Si no coincide, el parche fallará o dará un resultado corrupto.
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
-   - **Linux / macOS**: `xdelta3 -d -s "Suikoden III (USA).iso" suikoden-iii-traduccion-es-v1.0.8.xdelta "Suikoden III (ES).iso"`
-5. Para **v1.0.8**, comprueba que el ISO resultante tiene MD5 **`b09f43674855ac58377ae39256e1977d`**
+   - **Linux / macOS**: `xdelta3 -d -s "Suikoden III (USA).iso" suikoden-iii-traduccion-es-v1.0.9.xdelta "Suikoden III (ES).iso"`
+5. Para **v1.0.9**, comprueba que el ISO resultante tiene MD5 **`40d305db67018bc0ef3c5f4e1493f007`**
    (mismo tamaño que el original). Con v1.0.4 era `ae78e00e8476902683370d0515034546`.
 6. Carga el ISO resultante en tu emulador (PCSX2) o en tu método habitual para PS2.
 
