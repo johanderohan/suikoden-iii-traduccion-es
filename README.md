@@ -15,7 +15,13 @@ versión USA para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.0.9 — Batallas de ejército, entrenamiento y diálogos](../../releases/tag/v1.0.9)**.
+Última versión: **[v1.0.10 — Sinopsis del teatro](../../releases/tag/v1.0.10)**.
+
+Se han ajustado las seis sinopsis del teatro para que el texto quepa en la ventana de selección. En el guion 5, «Fin de Neclord», y en el 6, «Amor imperial», el nombre del protagonista importado ocupa una línea propia. Los diálogos de las obras se mantienen.
+
+Se han comprobado las seis sinopsis con los textos y glifos de la ISO. Falta ver la selección de obras en una partida avanzada y probarla en una PS2 real.
+
+En la 1.0.9 se hicieron los siguientes cambios.
 
 - Se acortan el diálogo del caballero de Zexen sobre las órdenes del castillo de Brass, una frase del duelo con Edge y el aviso de Kidd cuando falta dinero.
 - Se ajustan los avisos de entrenamiento físico y mágico y las cifras de daño y curación de la base en las batallas de ejército.
@@ -112,10 +118,12 @@ Si encuentras un texto cortado, en inglés o un error, abre una incidencia con u
    Si no coincide, el parche fallará o dará un resultado corrupto.
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
-   - **Linux / macOS**: `xdelta3 -d -s "Suikoden III (USA).iso" suikoden-iii-traduccion-es-v1.0.9.xdelta "Suikoden III (ES).iso"`
-5. Para **v1.0.9**, comprueba que el ISO resultante tiene MD5 **`40d305db67018bc0ef3c5f4e1493f007`**
+   - **Linux / macOS**: `xdelta3 -d -s "Suikoden III (USA).iso" suikoden-iii-traduccion-es-v1.0.10.xdelta "Suikoden III (ES).iso"`
+5. Para **v1.0.10**, comprueba que el ISO resultante tiene MD5 **`c6a1a8e409ffbeae3992562e2e91b05f`**
    (mismo tamaño que el original). Con v1.0.4 era `ae78e00e8476902683370d0515034546`.
 6. Carga el ISO resultante en tu emulador (PCSX2) o en tu método habitual para PS2.
+
+SHA-256 del parche v1.0.10 — `bf6cbe60551767f521a726a57560e83c43e01b9a5a2c9fb3c2d2188c220732db`
 
 Aplica cada versión sobre el **ISO USA original**, no sobre uno ya traducido.
 
