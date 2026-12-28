@@ -15,11 +15,15 @@ versión USA para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.0.10 — Sinopsis del teatro](../../releases/tag/v1.0.10)**.
+Última versión: **[v1.0.11 — Armería y batallas de ejército](../../releases/tag/v1.0.11)**.
 
-Se han ajustado las seis sinopsis del teatro para que el texto quepa en la ventana de selección. En el guion 5, «Fin de Neclord», y en el 6, «Amor imperial», el nombre del protagonista importado ocupa una línea propia. Los diálogos de las obras se mantienen.
+En la tienda de Dominic, el rótulo «Armería» y los mensajes de compra y venta vuelven a caber en la cabecera. En las batallas de ejército, el jefe de los soldados óseos aparece como «Cap. óseo» para dejar espacio a los PV.
 
-Se han comprobado las seis sinopsis con los textos y glifos de la ISO. Falta ver la selección de obras en una partida avanzada y probarla en una PS2 real.
+Se ha probado la armería en PCSX2 con Hugo en el capítulo 5. Se comprobaron los dos punteros y el ancho del nombre enemigo en la ISO, sin repetir la guerra contra Yuber. Sigue en investigación un aviso de bloqueo en el pasillo de la Runa Verdadera del Rayo. Esta versión no modifica ese evento.
+
+En la 1.0.10 se ajustaron las seis sinopsis del teatro para que el texto quepa en la ventana de selección. En el guion 5, «Fin de Neclord», y en el 6, «Amor imperial», el nombre del protagonista importado ocupa una línea propia. Los diálogos de las obras se mantienen.
+
+Se han comprobado las seis sinopsis con los textos y glifos de la ISO. Se han visto cinco obras en el castillo. Falta la prueba en una PS2 real.
 
 En la 1.0.9 se hicieron los siguientes cambios.
 
@@ -118,12 +122,12 @@ Si encuentras un texto cortado, en inglés o un error, abre una incidencia con u
    Si no coincide, el parche fallará o dará un resultado corrupto.
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
-   - **Linux / macOS**: `xdelta3 -d -s "Suikoden III (USA).iso" suikoden-iii-traduccion-es-v1.0.10.xdelta "Suikoden III (ES).iso"`
-5. Para **v1.0.10**, comprueba que el ISO resultante tiene MD5 **`c6a1a8e409ffbeae3992562e2e91b05f`**
+   - **Linux / macOS**: `xdelta3 -d -s "Suikoden III (USA).iso" suikoden-iii-traduccion-es-v1.0.11.xdelta "Suikoden III (ES).iso"`
+5. Para **v1.0.11**, comprueba que el ISO resultante tiene MD5 **`ab9e1c84602e27b762823253a038880f`**
    (mismo tamaño que el original). Con v1.0.4 era `ae78e00e8476902683370d0515034546`.
 6. Carga el ISO resultante en tu emulador (PCSX2) o en tu método habitual para PS2.
 
-SHA-256 del parche v1.0.10 — `bf6cbe60551767f521a726a57560e83c43e01b9a5a2c9fb3c2d2188c220732db`
+SHA-256 del parche v1.0.11 — `76b35c1457187c865fbbfcd8cbb1b61ca5c018e97599f6da2adea0c41b15021e`
 
 Aplica cada versión sobre el **ISO USA original**, no sobre uno ya traducido.
 
